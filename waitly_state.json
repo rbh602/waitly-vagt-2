@@ -31,7 +31,7 @@
   },
   "https://waitly.eu/da/foreninger/1762-koebenhavn-v/a-b-ny-carlsberg": {
     "Ekstern": 500,
-    "Intern": 250
+    "Intern": 254
   },
   "https://waitly.eu/da/foreninger/1800-frederiksberg-c/a-b-vesterbrogade-176-kochsvej-44-46": {
     "Ekstern venteliste": 250,
@@ -74,7 +74,7 @@
   },
   "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-borups-plads": {
     "Børneventeliste": 38,
-    "Ekstern venteliste": 1503,
+    "Ekstern venteliste": 1502,
     "Intern venteliste": 98
   },
   "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-gilbjerggaard": {
@@ -84,7 +84,7 @@
     "Skilsmisseliste": 1
   },
   "https://waitly.eu/da/foreninger/2200-koebenhavn-n/a-b-heimdal": {
-    "AB Heimdal - Anbefaling venteliste": 35,
+    "AB Heimdal - Anbefaling venteliste": 34,
     "AB Heimdal - Ekstern venteliste": 100,
     "AB Heimdal - Intern venteliste": 30
   },
@@ -98,7 +98,7 @@
   },
   "https://waitly.eu/da/foreninger/2200-koebenhavn-n/andelsboligforeningen-jaeger": {
     "A/B Jæger - Ekstern venteliste": 1723,
-    "A/B Jæger - Intern venteliste": 255
+    "A/B Jæger - Intern venteliste": 254
   },
   "https://waitly.eu/da/foreninger/2300-koebenhavn-s/a-b-cumberland": {
     "A/B Cumberland - Ekstern venteliste": 165,
@@ -109,7 +109,7 @@
     "AB Kolibrien - Intern venteliste (For beboere)": 34
   },
   "https://waitly.eu/da/foreninger/2400-koebenhavn-nv/a-b-soenderborghus": {
-    "Ekstern venteliste": 505,
+    "Ekstern venteliste": 507,
     "Familie venteliste": 120,
     "Intern venteliste": 55
   },
